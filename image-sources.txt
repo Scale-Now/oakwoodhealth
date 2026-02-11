@@ -1,0 +1,27 @@
+Image sources (please verify licensing before using):
+
+1) Pediatric visit (used for Primary Care image)
+URL: https://i.pinimg.com/736x/ad/92/64/ad9264af6c0eca161ae924a7768ac9c3.jpg
+Suggested filename: img-primary.jpg
+
+2) Outdoor therapy (used for Behavioral & Wellness image)
+URL: https://img.freepik.com/premium-photo/outdoor-therapy-therapist-leading-group-session_972075-11497.jpg
+Suggested filename: img-wellness.jpg
+
+3) Community class / educational (used for hero poster and Integrative image)
+URL: https://assets.website-files.com/5cf32f0f73a6232930b29302/645a77416a282c3f755e7a04_besteducationalclassesforseniorcitizens.jpeg
+Suggested filename: img-integrative.jpg (also hero-poster.jpg)
+
+4) Doctor portrait (source 4 — team)
+URL: https://img.freepik.com/premium-photo/indian-female-doctor-portrait-indian-female-doctor_890100-1237.jpg
+Suggested filename: doc4.jpg
+
+5) Doctor portrait (source 5 — team)
+URL: https://png.pngtree.com/png-clipart/20230509/original/pngtree-handsome-male-doctor-wearing-uniform-on-the-phone-photorealistic-png-image_9154394.png
+Suggested filename: doc5.png
+
+6) Doctor portrait (source 6 — team)
+URL: http://medicocompetente.org/wp-content/uploads/2015/02/medico-competente1.jpg
+Suggested filename: doc6.jpg
+
+IMPORTANT: I did not download these images. Please verify copyright/usage rights before saving and using them in production. To use locally, download each image and save into `assets/` with the suggested filenames. If you'd like, I can fetch and add placeholder images that are CC0-licensed instead.

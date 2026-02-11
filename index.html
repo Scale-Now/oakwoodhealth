@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oakwood Family Health Center — Holistic Healing</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="pill-nav" id="pillNav">
+      <a class="logo" href="#">Oakwood</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+      <a class="cta desktop-cta" href="#visit">Book Visit</a>
+        
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+      <button class="overlay-close" id="overlayClose" aria-label="Close menu">Close</button>
+      <ul class="overlay-links">
+        <li><a href="#about">About Oakwood</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#team">Meet the Team</a></li>
+        <li><a href="#visit">Plan a Visit</a></li>
+        <li><a class="overlay-cta" href="#visit">Schedule Now</a></li>
+        <li><a class="overlay-cta open-appointment" href="#" data-target="appointmentModal">Schedule Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://assets.website-files.com/5cf32f0f73a6232930b29302/645a77416a282c3f755e7a04_besteducationalclassesforseniorcitizens.jpeg">
+        <source src="assets/hero.mp4" type="video/mp4">
+        <!-- Replace the source above with your cinematic footage -->
+      </video>
+      <div class="hero-overlay">
+        <h1 class="hero-title">Welcome to Oakwood Family Health Center</h1>
+        <p class="hero-sub">Where healthcare feels like a warm conversation — whole-person care for every generation.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#visit">Book a Visit</a>
+          <a class="btn ghost" href="#services">Learn Our Approach</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wave-divider"> 
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,0 C300,100 900,0 1200,80 L1200,120 L0,120 Z" fill="#F5E9DB"></path>
+      </svg>
+    </section>
+
+    <section id="about" class="story single-col">
+      <div class="content">
+        <h2>Holistic Family-Centered Care</h2>
+        <p>At Oakwood, we blend clinical expertise with compassion. Our care is informed by evidence and delivered with warmth — the kind of environment that helps healing happen naturally.</p>
+        <p>Our approach centers the whole family: physical health, mental wellbeing, and community support. We believe trust is built through listening, clear communication, and small acts of kindness that make care feel human.</p>
+        <p><strong>Our values:</strong> Warmth, Accessibility, Evidence-based Care, Community Partnership, Preventive Focus.</p>
+        <a class="btn wide" href="#services">Explore Services</a>
+      </div>
+    </section>
+
+    <section id="services" class="zigzag">
+      <article class="item">
+        <div class="item-text">
+          <h3>Primary Care with a Personal Touch</h3>
+          <p>From well-child visits to chronic care management, our clinicians build long-term relationships with families to support lifelong wellness. Visits focus on prevention, shared decision-making, and coordination with specialists when needed.</p>
+          <ul>
+            <li>Well-child and adult preventive care</li>
+            <li>Chronic disease management</li>
+            <li>Care coordination and patient education</li>
+          </ul>
+        </div>
+        <figure class="item-media">
+          <img src="https://i.pinimg.com/736x/ad/92/64/ad9264af6c0eca161ae924a7768ac9c3.jpg" alt="A pediatric clinician gently talking with a parent while holding a smiling toddler" aria-describedby="desc-primary">
+          <figcaption>Genuine moments: clinician building rapport during a pediatric visit.</figcaption>
+        </figure>
+        <p id="desc-primary" class="visually-hidden">Photo shows a pediatric clinician sitting at eye level with a toddler on a parent's lap. Warm daylight, soft beige walls, the clinician smiles and uses gentle gestures while the parent listens attentively.</p>
+      </article>
+
+      <article class="item reverse">
+        <div class="item-text">
+          <h3>Behavioral & Mental Wellness</h3>
+          <p>Confidential counseling and family-centered therapy integrated into routine care so mind and body are treated together. We offer short-term therapy, parenting support, and referral pathways for specialty care.</p>
+          <ul>
+            <li>Individual and family therapy</li>
+            <li>Behavioral health screening during visits</li>
+            <li>Community support groups and workshops</li>
+          </ul>
+        </div>
+        <figure class="item-media">
+          <img src="https://img.freepik.com/premium-photo/outdoor-therapy-therapist-leading-group-session_972075-11497.jpg" alt="Outdoor group therapy session with families seated in a circle under trees" aria-describedby="desc-wellness">
+          <figcaption>Group support: families participating in a gentle outdoor session.</figcaption>
+        </figure>
+        <p id="desc-wellness" class="visually-hidden">Image depicts a small group meeting outdoors, adults and children seated in a circle on blankets beneath trees. The atmosphere is calm, with relaxed body language and natural light highlighting a sense of community.</p>
+      </article>
+
+      <article class="item">
+        <div class="item-text">
+          <h3>Preventive & Integrative Services</h3>
+          <p>Nutritional guidance, gentle movement classes, and community workshops help families thrive beyond the clinic visit. These offerings are designed to be culturally relevant, accessible, and family-friendly.</p>
+          <ul>
+            <li>Nutrition counseling and cooking demonstrations</li>
+            <li>Movement & mindfulness classes for all ages</li>
+            <li>Community health workshops and screenings</li>
+          </ul>
+        </div>
+        <figure class="item-media">
+          <img src="https://assets.website-files.com/5cf32f0f73a6232930b29302/645a77416a282c3f755e7a04_besteducationalclassesforseniorcitizens.jpeg" alt="Community wellness class with families practicing gentle movement" aria-describedby="desc-integrative">
+          <figcaption>Community wellness: inclusive classes encouraging movement and connection.</figcaption>
+        </figure>
+        <p id="desc-integrative" class="visually-hidden">Photo shows a mixed-age group in a bright studio space practicing gentle movement together. An instructor guides participants through slow, mindful exercises while children mimic simple stretches nearby.</p>
+      </article>
+    </section>
+
+    <section class="wave-divider invert"> 
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,80 C300,0 900,100 1200,0 L1200,120 L0,120 Z" fill="#FFFFFF"></path>
+      </svg>
+    </section>
+
+    <section id="team" class="story single-col soft-bg">
+      <div class="content">
+        <h2>Meet Our Team</h2>
+        <p>Practitioners who listen first, then act — a multi-disciplinary group committed to family wellness and trust. Each team member brings a mix of clinical training and community experience.</p>
+        <div class="team-grid">
+          <div class="team-card">
+            <img src="https://img.freepik.com/premium-photo/indian-female-doctor-portrait-indian-female-doctor_890100-1237.jpg" alt="Doctor portrait (source 4)" aria-describedby="desc-doc4">
+            <strong>Dr. Lin</strong>
+            <span>Family Medicine — 15 years; focuses on preventive care and chronic disease management.</span>
+            <p id="desc-doc4" class="visually-hidden">Portrait sourced from provided image 4: professional headshot with warm lighting and neutral background.</p>
+          </div>
+          <div class="team-card">
+            <img src="https://png.pngtree.com/png-clipart/20230509/original/pngtree-handsome-male-doctor-wearing-uniform-on-the-phone-photorealistic-png-image_9154394.png" alt="Doctor portrait (source 5)" aria-describedby="desc-doc5">
+            <strong>Dr. Carter</strong>
+            <span>Pediatrics — experienced in developmental screening and family-centered care.</span>
+            <p id="desc-doc5" class="visually-hidden">Portrait sourced from provided image 5: expressive and approachable headshot styled in professional-casual attire.</p>
+          </div>
+          <div class="team-card">
+            <img src="http://medicocompetente.org/wp-content/uploads/2015/02/medico-competente1.jpg" alt="Doctor portrait (source 6)" aria-describedby="desc-doc6">
+            <strong>Sam Rivera</strong>
+            <span>Behavioral Health — therapist specializing in child and adolescent mental health.</span>
+            <p id="desc-doc6" class="visually-hidden">Portrait sourced from provided image 6: calm, professional portrait with soft background and warm tones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="contact-cta">
+      <div class="content">
+        <h2>Plan Your Visit</h2>
+        <p>Call, book online, or stop by — we make it simple to connect with care that feels like home.</p>
+        <div class="cta-grid">
+          <a class="btn large primary" href="tel:+18005551234">Call Now</a>
+            <a class="btn large open-appointment" href="#" data-target="appointmentModal">Request Appointment</a>
+        </div>
+      </div>
+    </section>
+    
+      <!-- Appointment Modal -->
+      <div id="appointmentModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" data-close="true"></div>
+        <div class="modal-content" role="document">
+          <button class="modal-close" aria-label="Close appointment form">✕</button>
+          <h3 id="modalTitle">Book an Appointment</h3>
+          <p class="muted">Fill this short form and our team will contact you to confirm.</p>
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+              <label>Full name<input name="name" type="text" required placeholder="First and last name"><span class="error" aria-live="polite"></span></label>
+              <label>Email<input name="email" type="email" required placeholder="you@example.com"><span class="error" aria-live="polite"></span></label>
+              <label>Phone<input name="phone" type="tel" required placeholder="+1 555 555 5555"><span class="error" aria-live="polite"></span></label>
+              <label>Preferred date<input name="date" type="date"></label>
+              <label>Preferred time<input name="time" type="time"></label>
+              <label>Reason for visit<textarea name="reason" rows="3" required placeholder="Brief reason for appointment"></textarea><span class="error" aria-live="polite"></span></label>
+            </div>
+            <label class="consent"><input name="consent" type="checkbox" required> I consent to be contacted about this appointment.</label>
+            <div class="modal-actions">
+              <button type="submit" class="btn primary">Request Appointment</button>
+              <button type="button" class="btn ghost" data-close="true">Cancel</button>
+            </div>
+            <div id="formMessage" class="form-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+    <footer class="site-footer soft-bg">
+      <div class="content foot">
+        <div class="foot-left">
+          <strong>Oakwood Family Health Center</strong>
+          <address>123 Oakwood Lane, Your City</address>
+        </div>
+        <div class="foot-right">
+          <small>&copy; <span id="year"></span> Oakwood Family Health Center</small>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
